@@ -17,9 +17,6 @@ updates:
         update-types:
           - minor
           - patch
-    labels:
-      - dependencies
-      - github-actions
     commit-message:
       prefix: "ci(deps)"
       include: scope
@@ -41,9 +38,6 @@ updates:
         update-types:
           - minor
           - patch
-    labels:
-      - dependencies
-      - rust
     commit-message:
       prefix: "build(deps)"
       include: scope
@@ -63,9 +57,6 @@ updates:
         update-types:
           - minor
           - patch
-    labels:
-      - dependencies
-      - rust
     commit-message:
       prefix: "build(deps)"
       include: scope
